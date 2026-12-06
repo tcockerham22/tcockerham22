@@ -1,5 +1,11 @@
-## Hi there 👋 I'm Ty Cockerham
-
+# Hi there 👋 I'm Ty Cockerham
+---
+### Languages I Use
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+</p>
 <!--
 **tcockerham22/tcockerham22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
